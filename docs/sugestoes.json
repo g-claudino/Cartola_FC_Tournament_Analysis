@@ -1,7 +1,7 @@
 {
   "rodada": 37,
   "mercado_aberto": true,
-  "jogadores_avaliados": 150,
+  "jogadores_avaliados": 152,
   "times": {
     "100": {
       "formacao": "4-3-3",
@@ -735,18 +735,18 @@
         "minimo": 8.89
       },
       {
-        "id": 115537,
-        "nome": "Marcos Victor",
+        "id": 100842,
+        "nome": "Ruan",
         "pos": 3,
-        "clube": "BAH",
-        "adv": "BOT",
-        "casa": false,
-        "adv_pos": 14,
-        "preco": 5.02,
-        "media": 4.33,
-        "jogos": 13,
-        "nota": 4.04,
-        "minimo": 0.76
+        "clube": "CAM",
+        "adv": "VAS",
+        "casa": true,
+        "adv_pos": 11,
+        "preco": 6.2,
+        "media": 3.7,
+        "jogos": 20,
+        "nota": 3.94,
+        "minimo": 0.67
       }
     ],
     "MEI": [
@@ -793,6 +793,20 @@
         "minimo": 10.96
       },
       {
+        "id": 117632,
+        "nome": "Garro",
+        "pos": 4,
+        "clube": "COR",
+        "adv": "GRE",
+        "casa": true,
+        "adv_pos": 16,
+        "preco": 9.63,
+        "media": 4.85,
+        "jogos": 30,
+        "nota": 5.31,
+        "minimo": 0.74
+      },
+      {
         "id": 124552,
         "nome": "Lescano",
         "pos": 4,
@@ -805,20 +819,6 @@
         "jogos": 10,
         "nota": 5.1,
         "minimo": 2.85
-      },
-      {
-        "id": 68685,
-        "nome": "Alan Patrick",
-        "pos": 4,
-        "clube": "INT",
-        "adv": "RBB",
-        "casa": true,
-        "adv_pos": 8,
-        "preco": 7.2,
-        "media": 4.55,
-        "jogos": 28,
-        "nota": 4.59,
-        "minimo": 0.59
       }
     ],
     "ATA": [
