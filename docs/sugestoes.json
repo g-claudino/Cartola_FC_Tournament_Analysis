@@ -1,7 +1,7 @@
 {
   "rodada": 37,
   "mercado_aberto": false,
-  "jogadores_avaliados": 160,
+  "jogadores_avaliados": 166,
   "times": {
     "100": {
       "formacao": "4-3-3",
@@ -707,6 +707,20 @@
         "minimo": 0.72
       },
       {
+        "id": 87887,
+        "nome": "Balbuena",
+        "pos": 3,
+        "clube": "GRE",
+        "adv": "COR",
+        "casa": false,
+        "adv_pos": 15,
+        "preco": 8.33,
+        "media": 5.67,
+        "jogos": 12,
+        "nota": 5.14,
+        "minimo": 1.32
+      },
+      {
         "id": 92182,
         "nome": "Juninho",
         "pos": 3,
@@ -733,20 +747,6 @@
         "jogos": 28,
         "nota": 4.08,
         "minimo": 0.64
-      },
-      {
-        "id": 100842,
-        "nome": "Ruan",
-        "pos": 3,
-        "clube": "CAM",
-        "adv": "VAS",
-        "casa": true,
-        "adv_pos": 11,
-        "preco": 6.2,
-        "media": 3.7,
-        "jogos": 20,
-        "nota": 3.94,
-        "minimo": 0.67
       }
     ],
     "MEI": [
@@ -982,18 +982,18 @@
       "minimo": 0.91
     },
     {
-      "id": 103967,
-      "nome": "Bruno Santos",
+      "id": 108133,
+      "nome": "Isidro Pitta",
       "pos": 5,
-      "clube": "MIR",
-      "adv": "CAP",
-      "casa": true,
-      "adv_pos": 5,
-      "preco": 4.57,
-      "media": 3.17,
-      "jogos": 14,
-      "nota": 3.18,
-      "minimo": 0.65
+      "clube": "RBB",
+      "adv": "INT",
+      "casa": false,
+      "adv_pos": 18,
+      "preco": 4.89,
+      "media": 2.98,
+      "jogos": 29,
+      "nota": 3.05,
+      "minimo": 0.39
     },
     {
       "id": 141400,
