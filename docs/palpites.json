@@ -5,7 +5,7 @@
       "casa": "Botafogo",
       "fora": "Bahia",
       "data": "2026-11-28 21:00",
-      "hoje": true,
+      "hoje": false,
       "local": "Nilton Santos (Engenhão)",
       "previsao": {
         "gols_casa": 1.49,
@@ -25,7 +25,7 @@
       "casa": "Coritiba",
       "fora": "Flamengo",
       "data": "2026-11-29 16:00",
-      "hoje": false,
+      "hoje": true,
       "local": "Couto Pereira",
       "previsao": {
         "gols_casa": 1.02,
@@ -45,7 +45,7 @@
       "casa": "Vitória",
       "fora": "Santos",
       "data": "2026-11-29 16:00",
-      "hoje": false,
+      "hoje": true,
       "local": "Barradão",
       "previsao": {
         "gols_casa": 1.46,
@@ -65,7 +65,7 @@
       "casa": "Corinthians",
       "fora": "Grêmio",
       "data": "2026-11-29 18:30",
-      "hoje": false,
+      "hoje": true,
       "local": "Neo Química Arena",
       "previsao": {
         "gols_casa": 1.3,
@@ -85,7 +85,7 @@
       "casa": "Mirassol",
       "fora": "Athletico-PR",
       "data": "2026-11-29 18:30",
-      "hoje": false,
+      "hoje": true,
       "local": "Maião",
       "previsao": {
         "gols_casa": 1.4,
@@ -105,7 +105,7 @@
       "casa": "Internacional",
       "fora": "Red Bull Bragantino",
       "data": "2026-11-29 18:30",
-      "hoje": false,
+      "hoje": true,
       "local": "Beira-Rio",
       "previsao": {
         "gols_casa": 1.28,
@@ -125,7 +125,7 @@
       "casa": "Atlético-MG",
       "fora": "Vasco da Gama",
       "data": "2026-11-29 19:30",
-      "hoje": false,
+      "hoje": true,
       "local": "Arena MRV",
       "previsao": {
         "gols_casa": 1.6,
@@ -142,20 +142,7 @@
       ]
     }
   ],
-  "outros_hoje": [
-    {
-      "competicao": "Libertadores",
-      "hora": "17:00",
-      "casa": "Palmeiras",
-      "fora": "Estudiantes de La Plata",
-      "casa_id": 275,
-      "fora_id": null,
-      "gc": 1,
-      "gf": 0,
-      "encerrado": true,
-      "previsao": null
-    }
-  ],
+  "outros_hoje": [],
   "historico": {
     "jogos": 287,
     "acerto": 0.495,
