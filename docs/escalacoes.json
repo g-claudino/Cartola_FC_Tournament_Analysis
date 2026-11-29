@@ -13953,8 +13953,8 @@
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Canobbio",
-            "pos": 5,
+            "nome": "Thiago Silva",
+            "pos": 3,
             "clube": 266,
             "capitao": false,
             "situacao": "nao_jogou",
@@ -13971,17 +13971,17 @@
             "entrou": null
           },
           {
-            "nome": "Savarino",
-            "pos": 4,
-            "clube": 266,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
+            "nome": "Gabriel",
+            "pos": 5,
+            "clube": 277,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 4.8,
             "entrou": null
           },
           {
-            "nome": "Thiago Silva",
-            "pos": 3,
+            "nome": "Marcão",
+            "pos": 6,
             "clube": 266,
             "capitao": false,
             "situacao": "nao_jogou",
@@ -13998,6 +13998,24 @@
             "entrou": null
           },
           {
+            "nome": "Canobbio",
+            "pos": 5,
+            "clube": 266,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Savarino",
+            "pos": 4,
+            "clube": 266,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
             "nome": "Luciano Juba",
             "pos": 2,
             "clube": 265,
@@ -14010,33 +14028,6 @@
             "nome": "Matheus Pereira",
             "pos": 4,
             "clube": 283,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Gabriel",
-            "pos": 5,
-            "clube": 277,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 4.8,
-            "entrou": null
-          },
-          {
-            "nome": "Marcos Victor",
-            "pos": 3,
-            "clube": 265,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Marcão",
-            "pos": 6,
-            "clube": 266,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
@@ -14059,6 +14050,15 @@
             "situacao": "jogou",
             "pontos": 9.8,
             "entrou": null
+          },
+          {
+            "nome": "Marcos Victor",
+            "pos": 3,
+            "clube": 265,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
           }
         ],
         "banco": []
@@ -14069,35 +14069,26 @@
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Arias",
+            "nome": "Bobadilla",
             "pos": 4,
-            "clube": 275,
+            "clube": 276,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
             "entrou": null
           },
           {
-            "nome": "Léo Pereira",
+            "nome": "Pedro",
+            "pos": 5,
+            "clube": 262,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 18.45,
+            "entrou": null
+          },
+          {
+            "nome": "Alexander Barboza",
             "pos": 3,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Varela",
-            "pos": 2,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Abel Ferreira",
-            "pos": 6,
             "clube": 275,
             "capitao": false,
             "situacao": "nao_jogou",
@@ -14123,12 +14114,12 @@
             "entrou": null
           },
           {
-            "nome": "Arrascaeta",
-            "pos": 4,
-            "clube": 262,
+            "nome": "Abel Ferreira",
+            "pos": 6,
+            "clube": 275,
             "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.5,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
             "entrou": null
           },
           {
@@ -14141,12 +14132,65 @@
             "entrou": null
           },
           {
-            "nome": "Alexander Barboza",
+            "nome": "Varela",
+            "pos": 2,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Arrascaeta",
+            "pos": 4,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.5,
+            "entrou": null
+          },
+          {
+            "nome": "Léo Pereira",
             "pos": 3,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Arias",
+            "pos": 4,
             "clube": 275,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Bernabei",
+            "pos": 2,
+            "clube": 285,
+            "capitao": false,
+            "situacao": "a_jogar",
+            "pontos": 0.0,
+            "entrou": null
+          }
+        ],
+        "banco": []
+      },
+      "29436742": {
+        "pontos": 104.42,
+        "jogaram": 12,
+        "escalados": 12,
+        "jogadores": [
+          {
+            "nome": "Juninho",
+            "pos": 3,
+            "clube": 285,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 6.5,
             "entrou": null
           },
           {
@@ -14159,38 +14203,21 @@
             "entrou": null
           },
           {
-            "nome": "Bernabei",
+            "nome": "Renan Lodi",
             "pos": 2,
-            "clube": 285,
+            "clube": 282,
             "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
+            "situacao": "jogou",
+            "pontos": 8.2,
             "entrou": null
           },
           {
-            "nome": "Bobadilla",
+            "nome": "Carrascal",
             "pos": 4,
-            "clube": 276,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          }
-        ],
-        "banco": []
-      },
-      "29436742": {
-        "pontos": 91.5,
-        "jogaram": 12,
-        "escalados": 12,
-        "jogadores": [
-          {
-            "nome": "Breno Bidon",
-            "pos": 4,
-            "clube": 264,
+            "clube": 262,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.1,
+            "pontos": 6.6,
             "entrou": null
           },
           {
@@ -14199,7 +14226,16 @@
             "clube": 264,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.05,
+            "pontos": 5.37,
+            "entrou": null
+          },
+          {
+            "nome": "Walter",
+            "pos": 1,
+            "clube": 2305,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 8.9,
             "entrou": null
           },
           {
@@ -14212,21 +14248,12 @@
             "entrou": null
           },
           {
-            "nome": "Walter",
-            "pos": 1,
-            "clube": 2305,
+            "nome": "Neymar",
+            "pos": 4,
+            "clube": 277,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.0,
-            "entrou": null
-          },
-          {
-            "nome": "Samuel Lino",
-            "pos": 5,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 9.7,
+            "pontos": 21.9,
             "entrou": null
           },
           {
@@ -14239,6 +14266,15 @@
             "entrou": null
           },
           {
+            "nome": "Samuel Lino",
+            "pos": 5,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 9.7,
+            "entrou": null
+          },
+          {
             "nome": "Kaio César",
             "pos": 5,
             "clube": 264,
@@ -14248,77 +14284,23 @@
             "entrou": null
           },
           {
-            "nome": "Neymar",
+            "nome": "Breno Bidon",
             "pos": 4,
-            "clube": 277,
+            "clube": 264,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 21.9,
-            "entrou": null
-          },
-          {
-            "nome": "Juninho",
-            "pos": 3,
-            "clube": 285,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 6.5,
-            "entrou": null
-          },
-          {
-            "nome": "Renan Lodi",
-            "pos": 2,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Pedro",
-            "pos": 5,
-            "clube": 262,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 18.45,
-            "entrou": null
-          },
-          {
-            "nome": "Carrascal",
-            "pos": 4,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 6.6,
+            "pontos": 5.6,
             "entrou": null
           }
         ],
         "banco": [
           {
-            "nome": "Gabriel Batista",
-            "pos": 1,
-            "clube": 263,
+            "nome": "Jacy",
+            "pos": 3,
+            "clube": 294,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 0.6,
-            "entrou": false
-          },
-          {
-            "nome": "Alan Patrick",
-            "pos": 4,
-            "clube": 285,
-            "luxo": false,
-            "situacao": "jogou",
-            "pontos": 2.5,
-            "entrou": false
-          },
-          {
-            "nome": "Vitinho",
-            "pos": 5,
-            "clube": 285,
-            "luxo": true,
-            "situacao": "jogou",
-            "pontos": 1.4,
+            "pontos": 2.9,
             "entrou": false
           },
           {
@@ -14331,18 +14313,36 @@
             "entrou": false
           },
           {
-            "nome": "Jacy",
-            "pos": 3,
-            "clube": 294,
+            "nome": "Vitinho",
+            "pos": 5,
+            "clube": 285,
+            "luxo": true,
+            "situacao": "jogou",
+            "pontos": 1.4,
+            "entrou": false
+          },
+          {
+            "nome": "Alan Patrick",
+            "pos": 4,
+            "clube": 285,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 2.9,
+            "pontos": 2.5,
+            "entrou": false
+          },
+          {
+            "nome": "Gabriel Batista",
+            "pos": 1,
+            "clube": 263,
+            "luxo": false,
+            "situacao": "jogou",
+            "pontos": 0.6,
             "entrou": false
           }
         ]
       },
       "300778": {
-        "pontos": 59.36,
+        "pontos": 61.36,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
@@ -14356,21 +14356,30 @@
             "entrou": null
           },
           {
+            "nome": "Carrascal",
+            "pos": 4,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 6.6,
+            "entrou": null
+          },
+          {
+            "nome": "Pedro",
+            "pos": 5,
+            "clube": 262,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 18.45,
+            "entrou": null
+          },
+          {
             "nome": "Gabriel",
             "pos": 5,
             "clube": 277,
             "capitao": false,
             "situacao": "jogou",
             "pontos": 3.2,
-            "entrou": null
-          },
-          {
-            "nome": "Juninho Capixaba",
-            "pos": 2,
-            "clube": 280,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.2,
             "entrou": null
           },
           {
@@ -14383,6 +14392,24 @@
             "entrou": null
           },
           {
+            "nome": "Luciano Juba",
+            "pos": 2,
+            "clube": 265,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.3,
+            "entrou": null
+          },
+          {
+            "nome": "Carlos Vinícius",
+            "pos": 5,
+            "clube": 284,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 1.2,
+            "entrou": null
+          },
+          {
             "nome": "Leonardo Jardim",
             "pos": 6,
             "clube": 262,
@@ -14392,9 +14419,32 @@
             "entrou": null
           },
           {
-            "nome": "Carlos Vinícius",
-            "pos": 5,
-            "clube": 284,
+            "nome": "Lescano",
+            "pos": 4,
+            "clube": 267,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.5,
+            "entrou": null
+          },
+          {
+            "nome": "Léo Pereira",
+            "pos": 3,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": {
+              "nome": "Gustavo Marques",
+              "clube": 280,
+              "pontos": 1.7,
+              "luxo": false
+            }
+          },
+          {
+            "nome": "Juninho Capixaba",
+            "pos": 2,
+            "clube": 280,
             "capitao": false,
             "situacao": "jogou",
             "pontos": 1.2,
@@ -14408,56 +14458,6 @@
             "situacao": "jogou",
             "pontos": 0.5,
             "entrou": null
-          },
-          {
-            "nome": "Luciano Juba",
-            "pos": 2,
-            "clube": 265,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.3,
-            "entrou": null
-          },
-          {
-            "nome": "Léo Pereira",
-            "pos": 3,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": {
-              "nome": "Gustavo Marques",
-              "clube": 280,
-              "pontos": 0.2,
-              "luxo": false
-            }
-          },
-          {
-            "nome": "Lescano",
-            "pos": 4,
-            "clube": 267,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Pedro",
-            "pos": 5,
-            "clube": 262,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 18.45,
-            "entrou": null
-          },
-          {
-            "nome": "Carrascal",
-            "pos": 4,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 6.6,
-            "entrou": null
           }
         ],
         "banco": [
@@ -14467,25 +14467,7 @@
             "clube": 284,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 2.4,
-            "entrou": false
-          },
-          {
-            "nome": "Gustavo Marques",
-            "pos": 3,
-            "clube": 280,
-            "luxo": false,
-            "situacao": "jogou",
-            "pontos": 0.2,
-            "entrou": true
-          },
-          {
-            "nome": "Rodrigo Nestor",
-            "pos": 4,
-            "clube": 265,
-            "luxo": false,
-            "situacao": "jogou",
-            "pontos": 14.1,
+            "pontos": 3.9,
             "entrou": false
           },
           {
@@ -14498,30 +14480,39 @@
             "entrou": false
           },
           {
+            "nome": "Gustavo Marques",
+            "pos": 3,
+            "clube": 280,
+            "luxo": false,
+            "situacao": "jogou",
+            "pontos": 1.7,
+            "entrou": true
+          },
+          {
+            "nome": "Rodrigo Nestor",
+            "pos": 4,
+            "clube": 265,
+            "luxo": false,
+            "situacao": "jogou",
+            "pontos": 14.1,
+            "entrou": false
+          },
+          {
             "nome": "Mendoza",
             "pos": 5,
             "clube": 293,
             "luxo": true,
             "situacao": "jogou",
-            "pontos": 1.5,
+            "pontos": 3.0,
             "entrou": false
           }
         ]
       },
       "283417": {
-        "pontos": 45.6,
+        "pontos": 60.0,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
-          {
-            "nome": "Alan Patrick",
-            "pos": 4,
-            "clube": 285,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.5,
-            "entrou": null
-          },
           {
             "nome": "Erick",
             "pos": 5,
@@ -14529,24 +14520,6 @@
             "capitao": false,
             "situacao": "jogou",
             "pontos": 0.5,
-            "entrou": null
-          },
-          {
-            "nome": "João Victor",
-            "pos": 3,
-            "clube": 2305,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 6.2,
-            "entrou": null
-          },
-          {
-            "nome": "Eduardo",
-            "pos": 4,
-            "clube": 2305,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 11.0,
             "entrou": null
           },
           {
@@ -14559,12 +14532,66 @@
             "entrou": null
           },
           {
+            "nome": "João Victor",
+            "pos": 3,
+            "clube": 2305,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 6.2,
+            "entrou": null
+          },
+          {
+            "nome": "Weverton",
+            "pos": 1,
+            "clube": 284,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -1.7,
+            "entrou": null
+          },
+          {
             "nome": "Carlos Vinícius",
             "pos": 5,
             "clube": 284,
             "capitao": false,
             "situacao": "jogou",
             "pontos": 1.2,
+            "entrou": null
+          },
+          {
+            "nome": "Alan Patrick",
+            "pos": 4,
+            "clube": 285,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.5,
+            "entrou": null
+          },
+          {
+            "nome": "Eduardo",
+            "pos": 4,
+            "clube": 2305,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 11.0,
+            "entrou": null
+          },
+          {
+            "nome": "Montoro",
+            "pos": 4,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 4.3,
+            "entrou": null
+          },
+          {
+            "nome": "Alex Telles",
+            "pos": 2,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 14.4,
             "entrou": null
           },
           {
@@ -14582,16 +14609,7 @@
             "clube": 282,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Weverton",
-            "pos": 1,
-            "clube": 284,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": -1.7,
+            "pontos": 8.2,
             "entrou": null
           },
           {
@@ -14600,36 +14618,18 @@
             "clube": 282,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Alex Telles",
-            "pos": 2,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 14.4,
-            "entrou": null
-          },
-          {
-            "nome": "Montoro",
-            "pos": 4,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 4.3,
+            "pontos": 6.2,
             "entrou": null
           }
         ],
         "banco": [
           {
-            "nome": "Natanael",
-            "pos": 2,
-            "clube": 282,
+            "nome": "Arthur Chaves",
+            "pos": 3,
+            "clube": 263,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 0.0,
+            "pontos": 0.1,
             "entrou": false
           },
           {
@@ -14638,16 +14638,16 @@
             "clube": 2305,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 1.5,
+            "pontos": 1.2,
             "entrou": false
           },
           {
-            "nome": "Edson Carioca",
-            "pos": 5,
-            "clube": 2305,
-            "luxo": true,
+            "nome": "Natanael",
+            "pos": 2,
+            "clube": 282,
+            "luxo": false,
             "situacao": "jogou",
-            "pontos": 11.8,
+            "pontos": 5.0,
             "entrou": false
           },
           {
@@ -14660,30 +14660,21 @@
             "entrou": false
           },
           {
-            "nome": "Arthur Chaves",
-            "pos": 3,
-            "clube": 263,
-            "luxo": false,
+            "nome": "Edson Carioca",
+            "pos": 5,
+            "clube": 2305,
+            "luxo": true,
             "situacao": "jogou",
-            "pontos": 0.1,
+            "pontos": 11.8,
             "entrou": false
           }
         ]
       },
       "1380145": {
-        "pontos": 64.86,
+        "pontos": 73.06,
         "jogaram": 11,
         "escalados": 12,
         "jogadores": [
-          {
-            "nome": "Renan Lodi",
-            "pos": 2,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
           {
             "nome": "Samuel Lino",
             "pos": 5,
@@ -14691,42 +14682,6 @@
             "capitao": false,
             "situacao": "jogou",
             "pontos": 9.7,
-            "entrou": null
-          },
-          {
-            "nome": "Carrascal",
-            "pos": 4,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 6.6,
-            "entrou": null
-          },
-          {
-            "nome": "Léo Pereira",
-            "pos": 3,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Leonardo Jardim",
-            "pos": 6,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 5.51,
-            "entrou": null
-          },
-          {
-            "nome": "Pedro",
-            "pos": 5,
-            "clube": 262,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 18.45,
             "entrou": null
           },
           {
@@ -14739,21 +14694,12 @@
             "entrou": null
           },
           {
-            "nome": "Juninho Capixaba",
-            "pos": 2,
-            "clube": 280,
+            "nome": "Lucas Arcanjo",
+            "pos": 1,
+            "clube": 287,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 1.2,
-            "entrou": null
-          },
-          {
-            "nome": "Arrascaeta",
-            "pos": 4,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.5,
+            "pontos": -1.7,
             "entrou": null
           },
           {
@@ -14766,12 +14712,39 @@
             "entrou": null
           },
           {
-            "nome": "Lucas Arcanjo",
-            "pos": 1,
-            "clube": 287,
+            "nome": "Leonardo Jardim",
+            "pos": 6,
+            "clube": 262,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": -1.7,
+            "pontos": 5.51,
+            "entrou": null
+          },
+          {
+            "nome": "Juninho Capixaba",
+            "pos": 2,
+            "clube": 280,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 1.2,
+            "entrou": null
+          },
+          {
+            "nome": "Léo Pereira",
+            "pos": 3,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Arrascaeta",
+            "pos": 4,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.5,
             "entrou": null
           },
           {
@@ -14781,6 +14754,33 @@
             "capitao": false,
             "situacao": "jogou",
             "pontos": 1.2,
+            "entrou": null
+          },
+          {
+            "nome": "Renan Lodi",
+            "pos": 2,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 8.2,
+            "entrou": null
+          },
+          {
+            "nome": "Carrascal",
+            "pos": 4,
+            "clube": 262,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 6.6,
+            "entrou": null
+          },
+          {
+            "nome": "Pedro",
+            "pos": 5,
+            "clube": 262,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 18.45,
             "entrou": null
           }
         ],
@@ -14797,7 +14797,7 @@
         ]
       },
       "45022741": {
-        "pontos": 97.96,
+        "pontos": 102.96,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
@@ -14811,12 +14811,12 @@
             "entrou": null
           },
           {
-            "nome": "Matheus Bidu",
-            "pos": 2,
-            "clube": 264,
+            "nome": "Leonardo Jardim",
+            "pos": 6,
+            "clube": 262,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 1.9,
+            "pontos": 5.51,
             "entrou": null
           },
           {
@@ -14847,15 +14847,6 @@
             "entrou": null
           },
           {
-            "nome": "Kaio César",
-            "pos": 5,
-            "clube": 264,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 9.8,
-            "entrou": null
-          },
-          {
             "nome": "Samuel Lino",
             "pos": 5,
             "clube": 262,
@@ -14874,6 +14865,15 @@
             "entrou": null
           },
           {
+            "nome": "Cuiabano",
+            "pos": 2,
+            "clube": 267,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 5.0,
+            "entrou": null
+          },
+          {
             "nome": "Renê",
             "pos": 5,
             "clube": 287,
@@ -14883,12 +14883,21 @@
             "entrou": null
           },
           {
-            "nome": "Leonardo Jardim",
-            "pos": 6,
-            "clube": 262,
+            "nome": "Kaio César",
+            "pos": 5,
+            "clube": 264,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.51,
+            "pontos": 9.8,
+            "entrou": null
+          },
+          {
+            "nome": "Matheus Bidu",
+            "pos": 2,
+            "clube": 264,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 1.9,
             "entrou": null
           },
           {
@@ -14899,27 +14908,9 @@
             "situacao": "jogou",
             "pontos": 1.2,
             "entrou": null
-          },
-          {
-            "nome": "Cuiabano",
-            "pos": 2,
-            "clube": 267,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
           }
         ],
         "banco": [
-          {
-            "nome": "Alan Patrick",
-            "pos": 4,
-            "clube": 285,
-            "luxo": true,
-            "situacao": "jogou",
-            "pontos": 2.5,
-            "entrou": false
-          },
           {
             "nome": "David Duarte",
             "pos": 3,
@@ -14927,6 +14918,15 @@
             "luxo": false,
             "situacao": "jogou",
             "pontos": 0.5,
+            "entrou": false
+          },
+          {
+            "nome": "Alan Patrick",
+            "pos": 4,
+            "clube": 285,
+            "luxo": true,
+            "situacao": "jogou",
+            "pontos": 2.5,
             "entrou": false
           },
           {
@@ -14950,17 +14950,62 @@
         ]
       },
       "46075154": {
-        "pontos": 91.76,
+        "pontos": 99.96,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Pedro",
-            "pos": 5,
+            "nome": "Leonardo Jardim",
+            "pos": 6,
             "clube": 262,
-            "capitao": true,
+            "capitao": false,
             "situacao": "jogou",
-            "pontos": 18.45,
+            "pontos": 5.51,
+            "entrou": null
+          },
+          {
+            "nome": "Danilo",
+            "pos": 4,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 4.3,
+            "entrou": null
+          },
+          {
+            "nome": "Weverton",
+            "pos": 1,
+            "clube": 284,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -1.7,
+            "entrou": null
+          },
+          {
+            "nome": "Renê",
+            "pos": 5,
+            "clube": 287,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 17.3,
+            "entrou": null
+          },
+          {
+            "nome": "Matheus Bidu",
+            "pos": 2,
+            "clube": 264,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 1.9,
+            "entrou": null
+          },
+          {
+            "nome": "Kaio César",
+            "pos": 5,
+            "clube": 264,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 9.8,
             "entrou": null
           },
           {
@@ -14978,30 +15023,12 @@
             }
           },
           {
-            "nome": "Renan Lodi",
-            "pos": 2,
-            "clube": 282,
+            "nome": "Neymar",
+            "pos": 4,
+            "clube": 277,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Leonardo Jardim",
-            "pos": 6,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 5.51,
-            "entrou": null
-          },
-          {
-            "nome": "Matheus Bidu",
-            "pos": 2,
-            "clube": 264,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.9,
+            "pontos": 21.9,
             "entrou": null
           },
           {
@@ -15014,33 +15041,6 @@
             "entrou": null
           },
           {
-            "nome": "Neymar",
-            "pos": 4,
-            "clube": 277,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 21.9,
-            "entrou": null
-          },
-          {
-            "nome": "Weverton",
-            "pos": 1,
-            "clube": 284,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": -1.7,
-            "entrou": null
-          },
-          {
-            "nome": "Danilo",
-            "pos": 4,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 4.3,
-            "entrou": null
-          },
-          {
             "nome": "Dantas",
             "pos": 3,
             "clube": 293,
@@ -15050,41 +15050,41 @@
             "entrou": null
           },
           {
-            "nome": "Renê",
+            "nome": "Pedro",
             "pos": 5,
-            "clube": 287,
-            "capitao": false,
+            "clube": 262,
+            "capitao": true,
             "situacao": "jogou",
-            "pontos": 17.3,
+            "pontos": 18.45,
             "entrou": null
           },
           {
-            "nome": "Kaio César",
-            "pos": 5,
-            "clube": 264,
+            "nome": "Renan Lodi",
+            "pos": 2,
+            "clube": 282,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 9.8,
+            "pontos": 8.2,
             "entrou": null
           }
         ],
         "banco": [
           {
-            "nome": "Hugo Souza",
-            "pos": 1,
-            "clube": 264,
-            "luxo": false,
-            "situacao": "jogou",
-            "pontos": 0.3,
-            "entrou": false
-          },
-          {
-            "nome": "Vitinho",
-            "pos": 2,
+            "nome": "Arthur Chaves",
+            "pos": 3,
             "clube": 263,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 3.0,
+            "pontos": 0.1,
+            "entrou": true
+          },
+          {
+            "nome": "Vargas",
+            "pos": 5,
+            "clube": 293,
+            "luxo": true,
+            "situacao": "jogou",
+            "pontos": 2.7,
             "entrou": false
           },
           {
@@ -15097,55 +15097,37 @@
             "entrou": false
           },
           {
-            "nome": "Vargas",
-            "pos": 5,
-            "clube": 293,
-            "luxo": true,
-            "situacao": "jogou",
-            "pontos": 1.5,
-            "entrou": false
-          },
-          {
-            "nome": "Arthur Chaves",
-            "pos": 3,
+            "nome": "Vitinho",
+            "pos": 2,
             "clube": 263,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 0.1,
-            "entrou": true
+            "pontos": 3.0,
+            "entrou": false
+          },
+          {
+            "nome": "Hugo Souza",
+            "pos": 1,
+            "clube": 264,
+            "luxo": false,
+            "situacao": "jogou",
+            "pontos": 0.3,
+            "entrou": false
           }
         ]
       },
       "1061200": {
-        "pontos": 39.36,
+        "pontos": 39.96,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Fred",
-            "pos": 4,
-            "clube": 282,
+            "nome": "Juninho Capixaba",
+            "pos": 2,
+            "clube": 280,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Danilo",
-            "pos": 4,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 4.3,
-            "entrou": null
-          },
-          {
-            "nome": "Weverton",
-            "pos": 1,
-            "clube": 284,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": -1.7,
+            "pontos": 1.2,
             "entrou": null
           },
           {
@@ -15163,48 +15145,30 @@
             }
           },
           {
-            "nome": "Lucas Barbosa",
-            "pos": 5,
-            "clube": 280,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.1,
-            "entrou": null
-          },
-          {
-            "nome": "Juninho Capixaba",
-            "pos": 2,
-            "clube": 280,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.2,
-            "entrou": null
-          },
-          {
-            "nome": "Carlos Vinícius",
-            "pos": 5,
-            "clube": 284,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 1.8,
-            "entrou": null
-          },
-          {
-            "nome": "Wallace",
-            "pos": 3,
-            "clube": 284,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.5,
-            "entrou": null
-          },
-          {
-            "nome": "Luciano Juba",
-            "pos": 2,
+            "nome": "Rogério Ceni",
+            "pos": 6,
             "clube": 265,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 2.3,
+            "pontos": 5.96,
+            "entrou": null
+          },
+          {
+            "nome": "Fred",
+            "pos": 4,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -0.3,
+            "entrou": null
+          },
+          {
+            "nome": "Weverton",
+            "pos": 1,
+            "clube": 284,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -1.7,
             "entrou": null
           },
           {
@@ -15217,21 +15181,57 @@
             "entrou": null
           },
           {
+            "nome": "Carlos Vinícius",
+            "pos": 5,
+            "clube": 284,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 1.8,
+            "entrou": null
+          },
+          {
+            "nome": "Danilo",
+            "pos": 4,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 4.3,
+            "entrou": null
+          },
+          {
+            "nome": "Luciano Juba",
+            "pos": 2,
+            "clube": 265,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.3,
+            "entrou": null
+          },
+          {
+            "nome": "Lucas Barbosa",
+            "pos": 5,
+            "clube": 280,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.8,
+            "entrou": null
+          },
+          {
             "nome": "Vargas",
             "pos": 5,
             "clube": 293,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 1.5,
+            "pontos": 2.7,
             "entrou": null
           },
           {
-            "nome": "Rogério Ceni",
-            "pos": 6,
-            "clube": 265,
+            "nome": "Wallace",
+            "pos": 3,
+            "clube": 284,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.96,
+            "pontos": 0.5,
             "entrou": null
           }
         ],
@@ -15246,13 +15246,13 @@
             "entrou": false
           },
           {
-            "nome": "David Duarte",
-            "pos": 3,
-            "clube": 265,
-            "luxo": false,
+            "nome": "Erick Pulgar",
+            "pos": 4,
+            "clube": 262,
+            "luxo": true,
             "situacao": "jogou",
-            "pontos": 0.5,
-            "entrou": true
+            "pontos": 2.7,
+            "entrou": false
           },
           {
             "nome": "Gabriel",
@@ -15264,13 +15264,13 @@
             "entrou": false
           },
           {
-            "nome": "Erick Pulgar",
-            "pos": 4,
-            "clube": 262,
-            "luxo": true,
+            "nome": "David Duarte",
+            "pos": 3,
+            "clube": 265,
+            "luxo": false,
             "situacao": "jogou",
-            "pontos": 2.7,
-            "entrou": false
+            "pontos": 0.5,
+            "entrou": true
           },
           {
             "nome": "Marlon",
@@ -15278,25 +15278,16 @@
             "clube": 284,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 2.4,
+            "pontos": 3.9,
             "entrou": false
           }
         ]
       },
       "28924680": {
-        "pontos": 35.85,
+        "pontos": 37.55,
         "jogaram": 7,
         "escalados": 12,
         "jogadores": [
-          {
-            "nome": "Tiquinho Soares",
-            "pos": 5,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.4,
-            "entrou": null
-          },
           {
             "nome": "Matheus Pereira",
             "pos": 4,
@@ -15307,21 +15298,21 @@
             "entrou": null
           },
           {
+            "nome": "Tiquinho Soares",
+            "pos": 5,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.4,
+            "entrou": null
+          },
+          {
             "nome": "Marcão",
             "pos": 6,
             "clube": 266,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Gabriel",
-            "pos": 5,
-            "clube": 277,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 3.2,
             "entrou": null
           },
           {
@@ -15352,6 +15343,24 @@
             "entrou": null
           },
           {
+            "nome": "Pedro",
+            "pos": 5,
+            "clube": 262,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 18.45,
+            "entrou": null
+          },
+          {
+            "nome": "Gabriel",
+            "pos": 5,
+            "clube": 277,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 3.2,
+            "entrou": null
+          },
+          {
             "nome": "Lucas Paquetá",
             "pos": 4,
             "clube": 262,
@@ -15379,85 +15388,22 @@
             "entrou": null
           },
           {
-            "nome": "Pedro",
-            "pos": 5,
-            "clube": 262,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 18.45,
-            "entrou": null
-          },
-          {
             "nome": "Esquivel",
             "pos": 2,
             "clube": 293,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 3.0,
+            "pontos": 4.7,
             "entrou": null
           }
         ],
         "banco": []
       },
       "18271822": {
-        "pontos": 68.3,
+        "pontos": 75.32,
         "jogaram": 12,
         "escalados": 12,
         "jogadores": [
-          {
-            "nome": "Bernard",
-            "pos": 4,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Clarence Seedorf",
-            "pos": 6,
-            "clube": 264,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 5.05,
-            "entrou": null
-          },
-          {
-            "nome": "Kaio César",
-            "pos": 5,
-            "clube": 264,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 9.8,
-            "entrou": null
-          },
-          {
-            "nome": "Ruan",
-            "pos": 3,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Danilo",
-            "pos": 4,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 4.3,
-            "entrou": null
-          },
-          {
-            "nome": "Renê",
-            "pos": 5,
-            "clube": 287,
-            "capitao": true,
-            "situacao": "jogou",
-            "pontos": 25.95,
-            "entrou": null
-          },
           {
             "nome": "Baralhas",
             "pos": 4,
@@ -15468,21 +15414,12 @@
             "entrou": null
           },
           {
-            "nome": "Lucas Arcanjo",
-            "pos": 1,
-            "clube": 287,
+            "nome": "Clarence Seedorf",
+            "pos": 6,
+            "clube": 264,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": -1.7,
-            "entrou": null
-          },
-          {
-            "nome": "Mateus Silva",
-            "pos": 2,
-            "clube": 287,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.2,
+            "pontos": 5.37,
             "entrou": null
           },
           {
@@ -15495,12 +15432,66 @@
             "entrou": null
           },
           {
+            "nome": "Bernard",
+            "pos": 4,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.5,
+            "entrou": null
+          },
+          {
+            "nome": "Mateus Silva",
+            "pos": 2,
+            "clube": 287,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.2,
+            "entrou": null
+          },
+          {
+            "nome": "Danilo",
+            "pos": 4,
+            "clube": 263,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 4.3,
+            "entrou": null
+          },
+          {
+            "nome": "Ruan",
+            "pos": 3,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 5.0,
+            "entrou": null
+          },
+          {
+            "nome": "Lucas Arcanjo",
+            "pos": 1,
+            "clube": 287,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -1.7,
+            "entrou": null
+          },
+          {
+            "nome": "Kaio César",
+            "pos": 5,
+            "clube": 264,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 9.8,
+            "entrou": null
+          },
+          {
             "nome": "Vargas",
             "pos": 5,
             "clube": 293,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 1.5,
+            "pontos": 2.7,
             "entrou": null
           },
           {
@@ -15511,18 +15502,18 @@
             "situacao": "jogou",
             "pontos": 7.5,
             "entrou": null
+          },
+          {
+            "nome": "Renê",
+            "pos": 5,
+            "clube": 287,
+            "capitao": true,
+            "situacao": "jogou",
+            "pontos": 25.95,
+            "entrou": null
           }
         ],
         "banco": [
-          {
-            "nome": "Zé Vitor",
-            "pos": 4,
-            "clube": 287,
-            "luxo": false,
-            "situacao": "jogou",
-            "pontos": -1.2,
-            "entrou": false
-          },
           {
             "nome": "Emerson Royal",
             "pos": 2,
@@ -15533,12 +15524,12 @@
             "entrou": false
           },
           {
-            "nome": "Rossi",
-            "pos": 1,
-            "clube": 262,
+            "nome": "Zé Vitor",
+            "pos": 4,
+            "clube": 287,
             "luxo": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
+            "situacao": "jogou",
+            "pontos": -1.2,
             "entrou": false
           },
           {
@@ -15551,12 +15542,21 @@
             "entrou": false
           },
           {
+            "nome": "Rossi",
+            "pos": 1,
+            "clube": 262,
+            "luxo": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": false
+          },
+          {
             "nome": "Vitão",
             "pos": 3,
             "clube": 282,
             "luxo": false,
             "situacao": "jogou",
-            "pontos": 0.0,
+            "pontos": 6.2,
             "entrou": false
           }
         ]
@@ -15567,12 +15567,21 @@
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Gustavo Gómez",
-            "pos": 3,
-            "clube": 275,
+            "nome": "Acevedo",
+            "pos": 4,
+            "clube": 265,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Breno Lopes",
+            "pos": 5,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.9,
             "entrou": null
           },
           {
@@ -15585,26 +15594,17 @@
             "entrou": null
           },
           {
-            "nome": "Acevedo",
-            "pos": 4,
-            "clube": 265,
+            "nome": "Gustavo Gómez",
+            "pos": 3,
+            "clube": 275,
             "capitao": false,
             "situacao": "nao_jogou",
             "pontos": 0.0,
             "entrou": null
           },
           {
-            "nome": "Weverton",
-            "pos": 1,
-            "clube": 284,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": -1.7,
-            "entrou": null
-          },
-          {
-            "nome": "Abel Ferreira",
-            "pos": 6,
+            "nome": "Giay",
+            "pos": 2,
             "clube": 275,
             "capitao": false,
             "situacao": "nao_jogou",
@@ -15621,21 +15621,21 @@
             "entrou": null
           },
           {
+            "nome": "Weverton",
+            "pos": 1,
+            "clube": 284,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": -1.7,
+            "entrou": null
+          },
+          {
             "nome": "Samuel Lino",
             "pos": 5,
             "clube": 262,
             "capitao": false,
             "situacao": "jogou",
             "pontos": 9.7,
-            "entrou": null
-          },
-          {
-            "nome": "Léo Pereira",
-            "pos": 3,
-            "clube": 262,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
             "entrou": null
           },
           {
@@ -15648,12 +15648,12 @@
             "entrou": null
           },
           {
-            "nome": "Breno Lopes",
-            "pos": 5,
-            "clube": 294,
+            "nome": "Léo Pereira",
+            "pos": 3,
+            "clube": 262,
             "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.9,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
             "entrou": null
           },
           {
@@ -15666,8 +15666,8 @@
             "entrou": null
           },
           {
-            "nome": "Giay",
-            "pos": 2,
+            "nome": "Abel Ferreira",
+            "pos": 6,
             "clube": 275,
             "capitao": false,
             "situacao": "nao_jogou",
@@ -15678,7 +15678,7 @@
         "banco": []
       },
       "25313159": {
-        "pontos": 46.2,
+        "pontos": 46.52,
         "jogaram": 8,
         "escalados": 12,
         "jogadores": [
@@ -15724,7 +15724,7 @@
             "clube": 264,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 5.05,
+            "pontos": 5.37,
             "entrou": null
           },
           {
@@ -15799,6 +15799,51 @@
         "escalados": 12,
         "jogadores": [
           {
+            "nome": "Danielzinho",
+            "pos": 4,
+            "clube": 276,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Artur",
+            "pos": 5,
+            "clube": 276,
+            "capitao": true,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Luís Castro",
+            "pos": 6,
+            "clube": 1,
+            "capitao": false,
+            "situacao": "a_jogar",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Bruno Fuchs",
+            "pos": 3,
+            "clube": 275,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Acevedo",
+            "pos": 4,
+            "clube": 265,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
             "nome": "Matheuzinho",
             "pos": 4,
             "clube": 287,
@@ -15817,21 +15862,12 @@
             "entrou": null
           },
           {
-            "nome": "Luís Castro",
-            "pos": 6,
-            "clube": 1,
+            "nome": "Vitinho",
+            "pos": 2,
+            "clube": 263,
             "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Artur",
-            "pos": 5,
-            "clube": 276,
-            "capitao": true,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
+            "situacao": "jogou",
+            "pontos": 3.0,
             "entrou": null
           },
           {
@@ -15844,48 +15880,12 @@
             "entrou": null
           },
           {
-            "nome": "Vitinho",
-            "pos": 2,
-            "clube": 263,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 3.0,
-            "entrou": null
-          },
-          {
             "nome": "Isidro Pitta",
             "pos": 5,
             "clube": 280,
             "capitao": false,
             "situacao": "jogou",
             "pontos": 1.0,
-            "entrou": null
-          },
-          {
-            "nome": "Jacy",
-            "pos": 3,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.9,
-            "entrou": null
-          },
-          {
-            "nome": "Danielzinho",
-            "pos": 4,
-            "clube": 276,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Acevedo",
-            "pos": 4,
-            "clube": 265,
-            "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
             "entrou": null
           },
           {
@@ -15898,12 +15898,12 @@
             "entrou": null
           },
           {
-            "nome": "Bruno Fuchs",
+            "nome": "Jacy",
             "pos": 3,
-            "clube": 275,
+            "clube": 294,
             "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
+            "situacao": "jogou",
+            "pontos": 2.9,
             "entrou": null
           }
         ],
@@ -15915,12 +15915,30 @@
         "escalados": 12,
         "jogadores": [
           {
-            "nome": "Maicon",
+            "nome": "Josué",
+            "pos": 4,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 16.4,
+            "entrou": null
+          },
+          {
+            "nome": "Breno Lopes",
+            "pos": 5,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.9,
+            "entrou": null
+          },
+          {
+            "nome": "Tiago Cóser",
             "pos": 3,
             "clube": 294,
             "capitao": false,
-            "situacao": "nao_jogou",
-            "pontos": 0.0,
+            "situacao": "jogou",
+            "pontos": 1.2,
             "entrou": null
           },
           {
@@ -15930,6 +15948,60 @@
             "capitao": false,
             "situacao": "jogou",
             "pontos": 7.2,
+            "entrou": null
+          },
+          {
+            "nome": "Wallisson",
+            "pos": 4,
+            "clube": 2305,
+            "capitao": false,
+            "situacao": "a_jogar",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Pedro Rocha",
+            "pos": 5,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.5,
+            "entrou": null
+          },
+          {
+            "nome": "Willian Oliveira",
+            "pos": 4,
+            "clube": 1,
+            "capitao": false,
+            "situacao": "a_jogar",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Maicon",
+            "pos": 3,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "nao_jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Tinga",
+            "pos": 2,
+            "clube": 294,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 7.7,
+            "entrou": null
+          },
+          {
+            "nome": "Fernando Seabra",
+            "pos": 6,
+            "clube": 1,
+            "capitao": false,
+            "situacao": "a_jogar",
+            "pontos": 0.0,
             "entrou": null
           },
           {
@@ -15949,87 +16021,33 @@
             "situacao": "nao_jogou",
             "pontos": 0.0,
             "entrou": null
-          },
-          {
-            "nome": "Willian Oliveira",
-            "pos": 4,
-            "clube": 1,
-            "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Josué",
-            "pos": 4,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 16.4,
-            "entrou": null
-          },
-          {
-            "nome": "Wallisson",
-            "pos": 4,
-            "clube": 2305,
-            "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Tinga",
-            "pos": 2,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 7.7,
-            "entrou": null
-          },
-          {
-            "nome": "Tiago Cóser",
-            "pos": 3,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.2,
-            "entrou": null
-          },
-          {
-            "nome": "Fernando Seabra",
-            "pos": 6,
-            "clube": 1,
-            "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Pedro Rocha",
-            "pos": 5,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.5,
-            "entrou": null
-          },
-          {
-            "nome": "Breno Lopes",
-            "pos": 5,
-            "clube": 294,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 2.9,
-            "entrou": null
           }
         ],
         "banco": []
       },
       "51069766": {
-        "pontos": 4.51,
-        "jogaram": 6,
+        "pontos": 19.4,
+        "jogaram": 7,
         "escalados": 12,
         "jogadores": [
+          {
+            "nome": "Everson",
+            "pos": 1,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 5.0,
+            "entrou": null
+          },
+          {
+            "nome": "Eduardo Domínguez",
+            "pos": 6,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 2.8,
+            "entrou": null
+          },
           {
             "nome": "Alan Patrick",
             "pos": 4,
@@ -16049,11 +16067,29 @@
             "entrou": null
           },
           {
-            "nome": "Hulk",
+            "nome": "Victor Hugo",
+            "pos": 4,
+            "clube": 282,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Henry Mosquera",
             "pos": 5,
-            "clube": 266,
-            "capitao": true,
-            "situacao": "nao_jogou",
+            "clube": 280,
+            "capitao": false,
+            "situacao": "jogou",
+            "pontos": 0.0,
+            "entrou": null
+          },
+          {
+            "nome": "Alan Franco",
+            "pos": 3,
+            "clube": 1,
+            "capitao": false,
+            "situacao": "a_jogar",
             "pontos": 0.0,
             "entrou": null
           },
@@ -16076,30 +16112,12 @@
             "entrou": null
           },
           {
-            "nome": "Alan Franco",
-            "pos": 3,
-            "clube": 1,
-            "capitao": false,
-            "situacao": "a_jogar",
+            "nome": "Hulk",
+            "pos": 5,
+            "clube": 266,
+            "capitao": true,
+            "situacao": "nao_jogou",
             "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Everson",
-            "pos": 1,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Eduardo Domínguez",
-            "pos": 6,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 1.11,
             "entrou": null
           },
           {
@@ -16112,30 +16130,12 @@
             "entrou": null
           },
           {
-            "nome": "Henry Mosquera",
-            "pos": 5,
-            "clube": 280,
-            "capitao": false,
-            "situacao": "a_jogar",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
-            "nome": "Victor Hugo",
-            "pos": 4,
-            "clube": 282,
-            "capitao": false,
-            "situacao": "jogou",
-            "pontos": 0.0,
-            "entrou": null
-          },
-          {
             "nome": "Renan Lodi",
             "pos": 2,
             "clube": 282,
             "capitao": false,
             "situacao": "jogou",
-            "pontos": 0.0,
+            "pontos": 8.2,
             "entrou": null
           }
         ],
