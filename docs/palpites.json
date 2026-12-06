@@ -203,7 +203,28 @@
       ]
     }
   ],
-  "outros_hoje": [],
+  "outros_hoje": [
+    {
+      "competicao": "Copa do Brasil",
+      "hora": "16:00",
+      "casa": "Grêmio",
+      "fora": "Palmeiras",
+      "casa_id": 284,
+      "fora_id": 275,
+      "gc": null,
+      "gf": null,
+      "encerrado": false,
+      "previsao": {
+        "gols_casa": 1.13,
+        "gols_fora": 1.33,
+        "casa": 0.307,
+        "empate": 0.292,
+        "fora": 0.401,
+        "placar": "1 x 1",
+        "placar_prob": 0.128
+      }
+    }
+  ],
   "historico": {
     "jogos": 297,
     "acerto": 0.492,
